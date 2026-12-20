@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="src/assets/bgtree2.jpg" alt="My Growth Banner" width="100%">
+</p>
+
 # 🌱 My Growth — Personal Learning Journey
 
 > Every expert was once a beginner. This is my journey of learning, improving, and growing through time.

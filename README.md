@@ -8,6 +8,10 @@
 
 ## 📌 About The Project
 
+<p align="center">
+  <img src="src/assets/extree.png" alt="My Growth Banner" width="100%">
+</p>
+
 **My Growth** is a personal website created to document and showcase my learning journey, skill development, and personal improvement over time.
 
 The purpose of this project is to keep track of how far I have come, recognize the progress I have made, and reflect on the knowledge and skills I have gained along the way.

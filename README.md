@@ -1,16 +1,78 @@
-# React + Vite
+# 🌱 My Growth — Personal Learning Journey
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> Every expert was once a beginner. This is my journey of learning, improving, and growing through time.
 
-Currently, two official plugins are available:
+## 📌 About The Project
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+**My Growth** is a personal website created to document and showcase my learning journey, skill development, and personal improvement over time.
 
-## React Compiler
+The purpose of this project is to keep track of how far I have come, recognize the progress I have made, and reflect on the knowledge and skills I have gained along the way.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Rather than focusing only on the final results, this website represents the learning process itself — including the challenges, experiences, and continuous effort behind every improvement.
 
-## Expanding the ESLint configuration
+## ✨ Project Goals
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Track Progress:** Document my development and improvement over time.
+- **Showcase Skills:** Present the skills and knowledge I have acquired.
+- **Reflect on Learning:** Look back on my experiences and identify areas for improvement.
+- **Stay Motivated:** Keep myself motivated to continue learning and growing.
+
+## 🛠️ Tech Stack
+
+This project was developed using:
+
+- **React** — Building the user interface with reusable components.
+- **Vite** — Development environment and build tool.
+- **Tailwind CSS** — Styling and responsive design.
+- **AOS (Animate On Scroll)** — Scroll-based animations.
+- **React Icons** — Icons and visual elements.
+- **Git & GitHub** — Version control and project management.
+- **GitHub Pages** — Website deployment and hosting.
+
+## 🌐 Live Website
+
+Explore my learning journey here:
+
+**[My Growth — Visit Website](https://smilecat42.github.io/My-Growth/)**
+
+## 🚀 Run Locally
+
+To run this project on your local machine:
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/SmileCat42/My-Growth.git
+   ```
+
+2. Navigate to the project directory:
+
+   ```bash
+   cd My-Growth
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open the local URL provided by Vite in your browser.
+
+## 🎯 My Philosophy
+
+Learning is not about being perfect from the beginning. It is about making progress, learning from mistakes, and becoming better than yesterday.
+
+This project is a reminder that every small step contributes to something bigger.
+
+**The journey doesn't end here. There is always something new to learn and room to grow.** 🌱
+
+---
+
+Created with 💚 by [SmileCat42](https://github.com/SmileCat42)
